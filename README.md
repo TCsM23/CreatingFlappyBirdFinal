@@ -1,0 +1,1 @@
+Requires pygame-ce 2.5.7
